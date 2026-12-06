@@ -23,8 +23,8 @@ server. The service itself is not in this repository.
   Kingdom, France, Japan, Canada, India, Singapore and Spain.
 - **Languages:** the site and the apps come in 31 interface languages. Job text stays in the language the employer
   wrote it in.
-- **Apps:** the iOS app is on the [App Store](https://apps.apple.com/app/id6826945980). The Android app is in closed
-  testing on Google Play, and [workfinds.app](https://workfinds.app) shows its current status.
+- **Apps:** the iOS app is on the [App Store](https://apps.apple.com/app/id6826945980). The Android app is on
+  [Google Play](https://play.google.com/store/apps/details?id=app.workfinds).
 
 ## What the server can do
 
