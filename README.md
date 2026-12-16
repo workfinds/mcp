@@ -1,9 +1,9 @@
 # workfinds.app MCP server
 
 Search open jobs from your AI assistant. [workfinds.app](https://workfinds.app) is a free job search site and app that
-lists open jobs taken straight from employers' own career sites and hiring systems, so every job links to the real
-posting and you apply on the employer's own page. This repository holds the connection files for its public MCP
-server. The service itself is not in this repository.
+lists open jobs from company career pages, job boards and public job banks. Every job links to its original posting,
+so you apply on the employer's page (or the board's, where the board holds the application). This repository holds
+the connection files for its public MCP server. The service itself is not in this repository.
 
 - **Server address:** `https://workfinds.app/mcp` (Streamable HTTP)
 - **Access:** free, read-only, no sign-in and no API key
@@ -13,9 +13,9 @@ server. The service itself is not in this repository.
 
 ## About workfinds
 
-- **Only open jobs, linked to the employer's own posting.** Closed jobs are taken down. workfinds never applies for you.
+- **Only open jobs, linked to the original posting.** Closed jobs are taken down. workfinds never applies for you.
 - **Jobs you can apply for from your country.** Filter by the country you can work from, remote, hybrid or onsite,
-  employment type, posting date and listed salary. Place, work arrangement and pay are shown as the employer
+  employment type, posting date and listed salary. Place, work arrangement and pay are shown as the source
   published them.
 - **No ads and no third-party trackers.** Results are ordered by relevance and recency, never by payment.
 - **No AI mass auto-apply.** We don't add to the flood of job applications.
