@@ -6,7 +6,7 @@ so you apply on the employer's page (or the board's, where the board holds the a
 the connection files for its public MCP server. The service itself is not in this repository.
 
 - **Server address:** `https://workfinds.app/mcp` (Streamable HTTP)
-- **Access:** free, read-only, no sign-in and no API key
+- **Access:** free, no sign-in and no API key; read-only apart from `report_problem`, which only counts a problem category
 - **Setup page:** <https://workfinds.app/mcp>
 - **ChatGPT plugin:** <https://chatgpt.com/plugins/plugin_asdk_app_6af5a671610c8191aacf3a15581b31ce>
 - **Privacy:** <https://workfinds.app/privacy> · **Terms:** <https://workfinds.app/terms> · **Support:** support@workfinds.app
@@ -28,7 +28,7 @@ the connection files for its public MCP server. The service itself is not in thi
 
 ## What the server can do
 
-Five read-only tools. Every result links to its page on workfinds.app.
+Five read-only tools and one for reporting a problem. Every result links to its page on workfinds.app.
 
 | Tool | What it does |
 |---|---|
@@ -37,6 +37,7 @@ Five read-only tools. Every result links to its page on workfinds.app.
 | `get_company` | One employer: open jobs, and its size, headquarters and website when known |
 | `list_countries` | The country codes `search_jobs` accepts |
 | `list_roles` | The role families `search_jobs` accepts |
+| `report_problem` | Tells workfinds.app an answer was wrong, missing, outdated or broken. It takes only a category (and the tool it was about), counted; no text, job, company or personal detail is stored |
 
 Things to ask: "Find remote data engineer jobs I can apply for from the Philippines." · "Show hybrid marketing jobs in
 Germany posted in the last 7 days that list a salary." · "Open the first result and tell me where to apply." ·
