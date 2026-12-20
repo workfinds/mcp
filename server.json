@@ -2,9 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.workfinds/jobs",
   "title": "workfinds.app",
-  "description": "Search open jobs from company career sites by the country you can apply from, remote or onsite.",
-  "version": "1.0.1",
+  "description": "Open jobs from career pages, job boards and public job banks, each linked to its original posting.",
+  "version": "1.2.0",
   "websiteUrl": "https://workfinds.app/mcp",
+  "repository": {
+    "url": "https://github.com/workfinds/mcp",
+    "source": "github",
+    "id": "1452956036"
+  },
   "remotes": [
     {
       "type": "streamable-http",
