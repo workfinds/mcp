@@ -1,4 +1,4 @@
-# workfinds.app MCP server
+# workfinds.app: MCP server for job search
 
 Search open jobs from your AI assistant. [workfinds.app](https://workfinds.app) is a free job search site and app that
 lists open jobs from company career pages, job boards and public job banks. Every job links to its original posting,
@@ -32,7 +32,7 @@ Five read-only tools and one for reporting a problem. Every result links to its 
 
 | Tool | What it does |
 |---|---|
-| `search_jobs` | Search open jobs: words, the country you will work from, remote/hybrid/onsite, employment type, posting date, listed salary, role family |
+| `search_jobs` | Search open jobs: words, the country you will work from, city or region, remote/hybrid/onsite, employment type, posting date, listed salary, role family |
 | `get_job` | One job: place, work arrangement, employment type, pay when listed, when it was posted, whether it is still open, its apply link |
 | `get_company` | One employer: open jobs, and its size, headquarters and website when known |
 | `list_countries` | The country codes `search_jobs` accepts |

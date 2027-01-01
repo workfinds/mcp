@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.workfinds/jobs",
   "title": "workfinds.app",
-  "description": "Open jobs from career pages, job boards and public job banks, each linked to its original posting.",
-  "version": "1.2.0",
+  "description": "MCP server for job search: open jobs by country, remote, hybrid or onsite. Free, no sign-in.",
+  "version": "1.2.1",
   "websiteUrl": "https://workfinds.app/mcp",
   "repository": {
     "url": "https://github.com/workfinds/mcp",
